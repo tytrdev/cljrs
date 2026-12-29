@@ -57,3 +57,6 @@ bench/clojo_logreg/data/
 
 # Nix
 result
+
+# Direnv
+.direnv
