@@ -54,3 +54,6 @@ ehthumbs.db
 out/
 __pycache__/
 bench/clojo_logreg/data/
+
+# Nix
+result
